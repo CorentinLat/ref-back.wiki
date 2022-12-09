@@ -5,11 +5,22 @@ Vous pouvez importer votre vidéo, annoter vos décisions et consulter les stati
 
 Elle est divisée en 3 étapes:
 * [Création de la rencontre](#créer-la-rencontre)
-* [Analyse de la rencontre](#ajouter-des-décisions)
+* [Analyse de la rencontre](#analyser-la-rencontre)
 * [Résumé de la rencontre](#consulter-le-résumé)
 
-## Créer la Rencontre
+Chaque étape est également détaillée dans une vidéo.
 
-## Ajouter des décisions
+## Créer la Rencontre ([Vidéo](https://www.youtube.com))
+### Informations de la rencontre
+### Ajout de la vidéo
 
-## Consulter le résumé
+## Analyser la Rencontre ([Vidéo](https://www.youtube.com))
+### Gestion des Décisions
+#### Ajouter
+#### Modifier
+#### Supprimer
+### Commentaires globaux
+
+## Consulter le Résumé ([Vidéo](https://www.youtube.com))
+### Exporter le rapport
+### Exporter la vidéo
